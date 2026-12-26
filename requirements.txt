@@ -1,0 +1,5 @@
+scapy
+psutil
+fpdf2
+pywebview
+pythonnet; sys_platform == "win32"

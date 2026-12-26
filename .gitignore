@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.exe
+# captures and reports contain real IP addresses
+*.pcap
+*.pcapng
+*.pdf
+session_report*.txt
